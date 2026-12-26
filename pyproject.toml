@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auth-log-guard"
+version = "0.1.0"
+description = "Detect SSH brute-force patterns in OpenSSH auth logs"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "guozhongk" }]
+keywords = ["ssh", "security", "log-analysis", "brute-force-detection"]
+
+[project.scripts]
+auth-log-guard = "auth_log_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
